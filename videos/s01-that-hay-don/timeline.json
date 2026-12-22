@@ -1,0 +1,102 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "frames": 1050,
+ "captions": [
+  {
+   "text": "6 thói quen bị\nđổ lỗi gây\nung thư máu",
+   "start": 0,
+   "end": 3.2,
+   "size": 84
+  },
+  {
+   "text": "Thức khuya?",
+   "start": 3.5,
+   "end": 7.1,
+   "size": 80,
+   "color": "#C8423B"
+  },
+  {
+   "text": "Trà sữa?",
+   "start": 7.5,
+   "end": 11.1,
+   "size": 80,
+   "color": "#8A5A2B"
+  },
+  {
+   "text": "Tắm đêm?",
+   "start": 11.5,
+   "end": 15.1,
+   "size": 80,
+   "color": "#2F6F8F"
+  },
+  {
+   "text": "Dùng điện thoại?",
+   "start": 15.5,
+   "end": 19.1,
+   "size": 80,
+   "color": "#2F5663"
+  },
+  {
+   "text": "Uống ít nước?",
+   "start": 19.5,
+   "end": 23.1,
+   "size": 80,
+   "color": "#2F6F8F"
+  },
+  {
+   "text": "Căng thẳng?",
+   "start": 23.5,
+   "end": 27.1,
+   "size": 80,
+   "color": "#6B4FA0"
+  },
+  {
+   "text": "Người sống lành mạnh\nvẫn có thể mắc bệnh.",
+   "start": 27.7,
+   "end": 31.2,
+   "size": 62
+  },
+  {
+   "text": "BS CKII Tô Phước Hải, BV An Bình\nTiền Phong, 13/12/2026",
+   "start": 3.5,
+   "end": 31.2,
+   "y": 1570,
+   "size": 30,
+   "style": "small"
+  },
+  {
+   "text": "Đừng đổ lỗi\ncho người bệnh.",
+   "start": 31.8,
+   "end": 35,
+   "y": 470,
+   "size": 88,
+   "style": "card"
+  },
+  {
+   "text": "Ngủ đủ, ăn uống cân đối vẫn tốt\ncho sức khỏe nói chung.",
+   "start": 31.8,
+   "end": 35,
+   "y": 760,
+   "size": 40,
+   "style": "card"
+  },
+  {
+   "text": "Nguồn: BS CKII Tô Phước Hải (BV An Bình),\nbáo Tiền Phong, 13/12/2026",
+   "start": 31.8,
+   "end": 35,
+   "y": 970,
+   "size": 32,
+   "style": "card"
+  },
+  {
+   "text": "Nội dung tham khảo, không thay thế\nchẩn đoán và tư vấn của bác sĩ.",
+   "start": 31.8,
+   "end": 35,
+   "y": 1100,
+   "size": 32,
+   "style": "card"
+  }
+ ]
+}
