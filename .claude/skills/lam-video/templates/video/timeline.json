@@ -1,0 +1,11 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "frames": 360,
+  "captions": [
+    {"text": "Dòng chữ thứ nhất\nxuống dòng ở đây", "start": 0.6, "end": 5.4, "y": "140", "size": 46},
+    {"text": "Dòng chữ giữa màn hình", "start": 6.0, "end": 11.5, "y": "(h-text_h)/2", "size": 44},
+    {"text": "Ghi chú nhỏ cuối video", "start": 0.0, "end": 15.0, "y": "h-60", "size": 20, "style": "small"}
+  ]
+}
