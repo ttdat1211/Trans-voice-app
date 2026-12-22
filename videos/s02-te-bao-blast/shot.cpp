@@ -192,8 +192,8 @@ void take(int f,int w,int h){
     for(auto&c:st)if(&c!=&st[0]&&c.parent==i)pull+=bell((q-c.born)/.28f); // thân kéo giãn khi phân chia
     V p=i?mix(st[st[i].parent].p,st[i].p,e)+Y*(.35f*sinf(pi*e)):st[0].p;
     float rise=i?1:ease(BUD_A,BUD_B,q),breathe=.025f*sinf(q*2.6f+i*1.3f)*(1-sleepy);
-    p+=shake(i+700)*.6f+V(0,i?0:-.62f*(1-rise),0);
-    float grow=i?.45f+.55f*e:.72f+.28f*rise;
+    p+=shake(i+700)*.6f+V(0,i?0:-.04f*(1-rise),0);
+    float grow=i?.45f+.55f*e:.6f+.4f*rise;
     V size=V(r*(1+.16f*pull-breathe),r*(1-.1f*pull+breathe),r)*grow;
     float blink=1-.95f*bell((fract(q/3.7f+randf(i+2)*(i>0))-.86f)*24);
     float open=(i?.8f:mix(.35f,1.f,ease(.8f,2.4f,q)))*blink*(1-.8f*sleepy);
