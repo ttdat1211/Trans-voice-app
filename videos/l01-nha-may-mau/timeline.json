@@ -1,0 +1,508 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "fps": 24,
+ "captions": [
+  {
+   "text": "Ba nhóm bệnh",
+   "tu": [
+    2,
+    0,
+    0.5
+   ],
+   "den": [
+    2,
+    0,
+    5.5
+   ],
+   "x": 60,
+   "y": 52,
+   "size": 52
+  },
+  {
+   "text": "Nhà máy máu",
+   "tu": [
+    3,
+    0,
+    0.5
+   ],
+   "den": [
+    3,
+    0,
+    5.5
+   ],
+   "x": 60,
+   "y": 52,
+   "size": 52
+  },
+  {
+   "text": "Tòa án bằng chứng",
+   "tu": [
+    4,
+    0,
+    0.5
+   ],
+   "den": [
+    4,
+    0,
+    5.5
+   ],
+   "x": 60,
+   "y": 52,
+   "size": 52
+  },
+  {
+   "text": "Không ai có lỗi",
+   "tu": [
+    5,
+    0,
+    0.5
+   ],
+   "den": [
+    5,
+    0,
+    5.5
+   ],
+   "x": 60,
+   "y": 52,
+   "size": 52
+  },
+  {
+   "text": "Ung thư máu có lây không?",
+   "tu": [
+    6,
+    0,
+    0.5
+   ],
+   "den": [
+    6,
+    0,
+    5.5
+   ],
+   "x": 60,
+   "y": 52,
+   "size": 52
+  },
+  {
+   "text": "Khi nào nên đi khám?",
+   "tu": [
+    7,
+    0,
+    0.5
+   ],
+   "den": [
+    7,
+    0,
+    5.5
+   ],
+   "x": 60,
+   "y": 52,
+   "size": 52
+  },
+  {
+   "text": "Viện Ung thư Quốc gia Hoa Kỳ (NCI) · Hình minh họa, không phải ảnh hiển vi thật",
+   "tu": [
+    2,
+    1,
+    0
+   ],
+   "den": [
+    2,
+    5,
+    -0.5
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "GLOBOCAN 2024 (IARC) · Việt Nam, ước tính ca mới mỗi năm",
+   "tu": [
+    2,
+    5,
+    1
+   ],
+   "den": [
+    2,
+    -1,
+    0
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "Khoảng 7.763 ca mỗi năm",
+   "tu": [
+    2,
+    7,
+    8
+   ],
+   "den": [
+    2,
+    -1,
+    0
+   ],
+   "x": 1090,
+   "y": 52,
+   "size": 56
+  },
+  {
+   "text": "Viện Ung thư Quốc gia Hoa Kỳ (NCI) · Hình minh họa, không phải ảnh hiển vi thật",
+   "tu": [
+    3,
+    0,
+    1
+   ],
+   "den": [
+    3,
+    -1,
+    0
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "Hồng cầu: chở oxy",
+   "tu": [
+    3,
+    3,
+    0
+   ],
+   "den": [
+    3,
+    4,
+    -0.1
+   ],
+   "y": 60,
+   "size": 60,
+   "color": "#C8423B"
+  },
+  {
+   "text": "Bạch cầu: chống nhiễm trùng",
+   "tu": [
+    3,
+    4,
+    0
+   ],
+   "den": [
+    3,
+    5,
+    -0.1
+   ],
+   "y": 60,
+   "size": 60
+  },
+  {
+   "text": "Tiểu cầu: giúp cầm máu",
+   "tu": [
+    3,
+    5,
+    0
+   ],
+   "den": [
+    3,
+    6,
+    -0.3
+   ],
+   "y": 60,
+   "size": 60,
+   "color": "#8A6210"
+  },
+  {
+   "text": "Blast bất thường: không trưởng thành, vẫn nhân lên",
+   "tu": [
+    3,
+    8,
+    0
+   ],
+   "den": [
+    3,
+    9,
+    3
+   ],
+   "y": 60,
+   "size": 52,
+   "color": "#6B4FA0"
+  },
+  {
+   "text": "Chỗ cho tế bào khỏe mạnh ít dần",
+   "tu": [
+    3,
+    10,
+    0
+   ],
+   "den": [
+    3,
+    11,
+    -0.3
+   ],
+   "y": 60,
+   "size": 52
+  },
+  {
+   "text": "Thiếu hồng cầu: mệt, xanh xao",
+   "tu": [
+    3,
+    11,
+    2
+   ],
+   "den": [
+    3,
+    11,
+    6
+   ],
+   "y": 60,
+   "size": 52,
+   "color": "#C8423B"
+  },
+  {
+   "text": "Thiếu bạch cầu khỏe: dễ nhiễm trùng",
+   "tu": [
+    3,
+    11,
+    6.1
+   ],
+   "den": [
+    3,
+    11,
+    9.6
+   ],
+   "y": 60,
+   "size": 52
+  },
+  {
+   "text": "Thiếu tiểu cầu: dễ bầm tím, khó cầm máu",
+   "tu": [
+    3,
+    11,
+    9.7
+   ],
+   "den": [
+    3,
+    12,
+    -0.2
+   ],
+   "y": 60,
+   "size": 52,
+   "color": "#8A6210"
+  },
+  {
+   "text": "Hội Ung thư Hoa Kỳ (ACS), 07/2025 · NCI",
+   "tu": [
+    4,
+    1,
+    0
+   ],
+   "den": [
+    4,
+    7,
+    -0.5
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "Hội Ung thư Hoa Kỳ (ACS), 07/2025",
+   "tu": [
+    4,
+    7,
+    0
+   ],
+   "den": [
+    4,
+    8,
+    -0.5
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "BS CKII Tô Phước Hải, BV An Bình · Tiền Phong, 13/12/2026",
+   "tu": [
+    4,
+    8,
+    0
+   ],
+   "den": [
+    4,
+    10,
+    -0.5
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "NCI: nhiều người có yếu tố nguy cơ không mắc bệnh, nhiều người không có vẫn mắc",
+   "tu": [
+    4,
+    10,
+    0
+   ],
+   "den": [
+    4,
+    -1,
+    0
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "Hội Ung thư Hoa Kỳ (ACS), 07/2025 · Hình minh họa, không phải ảnh hiển vi thật",
+   "tu": [
+    5,
+    1,
+    0
+   ],
+   "den": [
+    5,
+    4,
+    -0.6
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "Có khi từ trước lúc chào đời",
+   "tu": [
+    5,
+    3,
+    0
+   ],
+   "den": [
+    5,
+    4,
+    -0.6
+   ],
+   "y": 60,
+   "size": 56
+  },
+  {
+   "text": "Phần lớn trẻ mắc bệnh và cha mẹ\nđã không thể làm gì để ngăn bệnh.",
+   "tu": [
+    5,
+    5,
+    1
+   ],
+   "den": [
+    5,
+    6,
+    -0.3
+   ],
+   "x": 60,
+   "y": 60,
+   "size": 50
+  },
+  {
+   "text": "Hội Ung thư Hoa Kỳ (ACS), 07/2025",
+   "tu": [
+    5,
+    5,
+    0
+   ],
+   "den": [
+    5,
+    7,
+    -0.3
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "ThS.BS Vương Ngọc Dương, BVĐK Tâm Anh Hà Nội · VnExpress, 04/10/2025",
+   "tu": [
+    6,
+    1,
+    0
+   ],
+   "den": [
+    6,
+    5,
+    -0.3
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "BS CKII Tô Phước Hải, BV An Bình · Tiền Phong, 13/12/2026",
+   "tu": [
+    7,
+    1,
+    0
+   ],
+   "den": [
+    7,
+    -1,
+    0
+   ],
+   "x": 60,
+   "y": 992,
+   "size": 28,
+   "style": "small"
+  },
+  {
+   "text": "Dấu hiệu để đi khám, không phải kết luận",
+   "tu": [
+    7,
+    2,
+    1
+   ],
+   "den": [
+    7,
+    3,
+    -0.3
+   ],
+   "y": 60,
+   "size": 52
+  },
+  {
+   "text": "Xem tiếp: ba cánh cửa điều trị",
+   "tu": [
+    8,
+    4,
+    3
+   ],
+   "den": [
+    8,
+    5,
+    0
+   ],
+   "y": 60,
+   "size": 56
+  },
+  {
+   "text": "Nội dung mang tính giáo dục, không thay thế tư vấn của bác sĩ.",
+   "tu": [
+    8,
+    5,
+    0
+   ],
+   "den": [
+    8,
+    -1,
+    0
+   ],
+   "y": 960,
+   "size": 40,
+   "style": "small"
+  }
+ ]
+}
