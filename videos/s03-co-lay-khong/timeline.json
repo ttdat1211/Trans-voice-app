@@ -1,0 +1,111 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "frames": 900,
+ "captions": [
+  {
+   "text": "Chồng bị ung thư máu,\nvợ con ở chung\ncó bị lây không?",
+   "start": 0,
+   "end": 4.0,
+   "size": 63
+  },
+  {
+   "text": "Câu hỏi bạn đọc gửi báo VnExpress",
+   "start": 0,
+   "end": 4.0,
+   "y": 1570,
+   "size": 32,
+   "style": "small"
+  },
+  {
+   "text": "Ăn chung?",
+   "start": 4.4,
+   "end": 8.1,
+   "size": 84,
+   "color": "#C8423B"
+  },
+  {
+   "text": "Quan hệ vợ chồng?",
+   "start": 8.6,
+   "end": 12.3,
+   "size": 74,
+   "color": "#2F5663"
+  },
+  {
+   "text": "Nhận máu\nđã sàng lọc?",
+   "start": 12.8,
+   "end": 16.5,
+   "size": 76,
+   "color": "#A92F2B"
+  },
+  {
+   "text": "Vì sao không lây?",
+   "start": 17.0,
+   "end": 19.6,
+   "size": 76
+  },
+  {
+   "text": "Hệ miễn dịch nhận ra\nvà loại bỏ tế bào lạ.",
+   "start": 19.8,
+   "end": 23.2,
+   "size": 64,
+   "color": "#23705F"
+  },
+  {
+   "text": "Cứ ăn cùng nhau,\ncứ ở bên nhau.",
+   "start": 23.9,
+   "end": 26.5,
+   "size": 72
+  },
+  {
+   "text": "ThS.BS Vương Ngọc Dương, BV Tâm Anh Hà Nội\nVnExpress, 04/10/2025",
+   "start": 4.4,
+   "end": 16.6,
+   "y": 1572,
+   "size": 30,
+   "style": "small"
+  },
+  {
+   "text": "Hình minh họa, không phải ảnh hiển vi thật\nThS.BS Vương Ngọc Dương, BV Tâm Anh Hà Nội\nVnExpress, 04/10/2025",
+   "start": 17.0,
+   "end": 23.2,
+   "y": 1545,
+   "size": 30,
+   "style": "small"
+  },
+  {
+   "text": "Người bệnh cần\nbạn ở gần.",
+   "start": 27.1,
+   "end": 30,
+   "y": 420,
+   "size": 88,
+   "style": "card"
+  },
+  {
+   "text": "Ung thư máu không lây\ntừ người sang người.",
+   "start": 27.1,
+   "end": 30,
+   "y": 710,
+   "size": 46,
+   "style": "card",
+   "color": "#23705F"
+  },
+  {
+   "text": "Nguồn: ThS.BS Vương Ngọc Dương,\nBVĐK Tâm Anh Hà Nội\nVnExpress, 04/10/2025",
+   "start": 27.1,
+   "end": 30,
+   "y": 900,
+   "size": 32,
+   "style": "card"
+  },
+  {
+   "text": "Nội dung tham khảo, không thay thế\nchẩn đoán và tư vấn của bác sĩ.",
+   "start": 27.1,
+   "end": 30,
+   "y": 1070,
+   "size": 32,
+   "style": "card"
+  }
+ ]
+}
