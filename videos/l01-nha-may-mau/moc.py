@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Mốc thời gian L1. Có giong/NN*.wav thì dùng độ dài thật và khoảng lặng thật; chưa có thì ước tính.
 moc.py OUT.txt  -> mỗi dòng một phần: bắt đầu, độ dài, rồi giây bắt đầu của từng đoạn văn (tính trong phần)."""
-import glob, os, re, sys, wave
+import glob, os, re, subprocess, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); GAP = 1.0
 def silences(path):
-    w = wave.open(path); n = w.getnframes(); sr = w.getframerate()
-    if w.getsampwidth() != 2: sys.exit(f'{path}: cần WAV 16 bit')
-    x = np.frombuffer(w.readframes(n), '<i2').reshape(-1, w.getnchannels()).mean(1) / 32768
+    sr = 16000                                            # đọc qua ffmpeg nên nhận mọi kiểu WAV
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, '<f4'); n = len(x)
     k = sr // 50; e = np.sqrt((x[:len(x) // k * k].reshape(-1, k)**2).mean(1)); q = e < max(.004, np.percentile(e, 90) * .05)
     out, a = [], None
     for i, s in enumerate(np.append(q, False)):

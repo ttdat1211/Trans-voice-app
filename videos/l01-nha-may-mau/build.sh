@@ -2,7 +2,8 @@
 # L1, video ngang 1920x1080, 24 fps.  Khung được render rộng hơn 1/30 mỗi chiều rồi cắt lề.
 #   bash build.sh --anh 7,86,179           ảnh thử nửa cỡ tại các giây, ghi vào preview/
 #   bash build.sh --doan 170 12 out.mp4    đoạn thử nửa cỡ, không tiếng, có chữ
-# Bản đầy đủ: thêm khi đã có giong/01.wav ... 08.wav (moc.py tự lấy mốc theo giọng thật).
+#   bash build.sh                          bản đầy đủ + .srt; cần giong/01.wav ... 08.wav
+# Hình lưu theo từng đoạn 10 giây trong .render/ nên bị ngắt thì chạy lại là làm tiếp.
 set -euo pipefail
 cd "$(dirname "$0")"
 INC=$(git rev-parse --show-toplevel)/.claude/skills/code-to-video-cpp/library/source/96
@@ -19,5 +20,15 @@ case "${1:-}" in
   for i in 0 1 2 3; do raw $((a+i*k)) $k -c:v libx264 -crf 14 -pix_fmt yuv420p $T/$i.mp4 & echo "file '$T/$i.mp4'" >> $T/l; done; wait
   python3 captions.py $T .5 | sed -E "s/\[0:v\]/[in]/; s/^/[0:v]setpts=PTS+$2\/TB[in];/" > $T/f
   ffmpeg -loglevel error -y -f concat -safe 0 -i $T/l -filter_complex_script $T/f -map '[out]' -c:v libx264 -crf 19 -movflags +faststart -output_ts_offset -$2 "$4";;
-*) echo "Chưa có giọng đọc: xem README.md"; exit 1;;
+*) for i in 1 2 3 4 5 6 7 8; do ls giong/0$i*.wav >/dev/null 2>&1 || { echo "Thiếu giong/0$i.wav, xem README.md"; exit 1; }; done
+  N=$(python3 -c "import moc;s=moc.sections()[-1];print(int((s[0]+s[1])*$FPS))")
+  C=.render/$(cat shot.cpp nhamay.hpp chu.py ../chung/*.hpp $MOC | sha1sum | cut -c1-10); mkdir -p $C; W=1920 H=1080 RW=1986 RH=1118
+  for ((i=0; i<N; i+=240)); do f=$C/$(printf %06d $i).mp4; echo "file '$PWD/$f'" >> $T/l; [ -s $f ] && continue
+    ( raw $i $((i+240>N ? N-i : 240)) -c:v libx264 -preset fast -crf 14 -pix_fmt yuv420p $T/$i.mp4 && mv $T/$i.mp4 $f ) &
+    while [ $(jobs -rp | wc -l) -ge $(nproc) ]; do wait -n; done; done; wait
+  python3 sound.py $T/mix.wav; python3 captions.py $T 1 > $T/f; python3 phude.py l01-nha-may-mau.srt
+  L=$(ffmpeg -hide_banner -nostats -i $T/mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | python3 -c "import sys,json,re;d=json.loads(re.search(r'\{[^{}]*\}',sys.stdin.read())[0]);print(f\"measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}\")")
+  ffmpeg -loglevel error -y -f concat -safe 0 -i $T/l -i $T/mix.wav -filter_complex_script $T/f -map '[out]' -map 1:a -c:v libx264 -preset medium -crf 18 \
+    -af loudnorm=I=-14:TP=-1.5:LRA=11:$L -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart l01-nha-may-mau.mp4
+  ffprobe -v error -show_entries format=duration -of default=nw=1 l01-nha-may-mau.mp4;;
 esac
