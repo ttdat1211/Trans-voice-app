@@ -35,12 +35,13 @@ for ((s=0; s<N; s+=step)); do
   echo "file '$TMP/p$s.mp4'" >> "$TMP/list.txt"
 done
 wait
+check=$(cat "$TMP/list.txt" | wc -l); [ "$(ls "$TMP"/p*.mp4 | wc -l)" = "$check" ] || { echo "Thiếu đoạn hình"; exit 1; }
 
 DUR=$(python3 -c "print($N/$FPS)")
 python3 sound.py "$TMP/mix.wav" "$DUR"
 
 python3 captions.py "$TMP" 1 > "$TMP/filter.txt"
 ffmpeg -loglevel error -y -f concat -safe 0 -i "$TMP/list.txt" -i "$TMP/mix.wav" -filter_complex_script "$TMP/filter.txt" \
-  -map '[out]' -map 1:a -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT"
+  -map '[out]' -map 1:a -c:v libx264 -preset medium -crf 18 -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT"
 ffprobe -v error -show_entries format=duration -of default=nw=1 "$OUT"
 echo "$OUT"
