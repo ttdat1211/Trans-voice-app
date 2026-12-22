@@ -9,6 +9,8 @@ Skill này điều phối quy trình. Phần dựng hình, chuyển động và 
 
 Bắt đầu ở bước người dùng yêu cầu. Hai điểm dừng bắt buộc để người dùng quyết định: **chọn phong cách** (bước 3) và **duyệt bản thử** (bước 4). Không render bản đầy đủ khi chưa được đồng ý.
 
+**Chạy trên máy của người dùng, không dùng đám mây.** Đọc `$SKILL/may-cuc-bo.md` trước khi dựng: kiểm tra máy, render chạy nền, tạo giọng bằng VoiceStudio.
+
 ## 1. Cài skill code-to-video-cpp vào dự án
 
 Bỏ qua nếu `.claude/skills/code-to-video-cpp/SKILL.md` đã có.
@@ -52,7 +54,7 @@ Tạo `videos/<tên-video>/` từ mẫu: `shot.cpp`, `sound.py`, `timeline.json`
 ## 5. Render bản đầy đủ
 
 ```bash
-bash build.sh                 # ra videos/<tên-video>/<tên-video>.mp4
+JOBS=$(( $(nproc) - 2 )) bash build.sh    # chạy nền (run_in_background); ra videos/<tên-video>/<tên-video>.mp4
 ```
 Render song song theo số nhân CPU; mỗi tiến trình tự chạy lại dòng thời gian từ đầu nên các đoạn nối khớp nhau. Chữ lấy từ `timeline.json` (mỗi dòng tối đa khoảng 25 ký tự ở khung 720 px; `expansion=none` đã xử lý ký tự `%`).
 

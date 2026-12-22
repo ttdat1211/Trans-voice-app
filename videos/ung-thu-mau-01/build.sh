@@ -3,13 +3,14 @@
 # Usage: bash build.sh [output.mp4]     Needs clang++, ffmpeg, python3 + numpy.
 set -euo pipefail
 cd "$(dirname "$0")"
+. "$(git rev-parse --show-toplevel)/.claude/skills/lam-video/scripts/may.sh"
 ROOT=$(git rev-parse --show-toplevel)
 INC="$ROOT/.claude/skills/code-to-video-cpp/library/source/96"
 OUT=${1:-ung-thu-mau-01.mp4}
 W=720 H=1280 N=1080 JOBS=${JOBS:-$(nproc)}
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 
-clang++ -O3 -ffast-math -std=c++20 -I "$INC" cells.cpp -o "$TMP/cells"
+"$CXX" -O3 -ffast-math -std=c++20 -I "$INC" cells.cpp -o "$TMP/cells"
 
 # Render in parallel chunks (each process replays the deterministic timeline).
 step=$(( (N + JOBS - 1) / JOBS )); : > "$TMP/list.txt"

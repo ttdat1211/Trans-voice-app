@@ -54,7 +54,8 @@ if at is not None:
 chain, last = [], '0:v'
 for n, (c, p, x, y) in enumerate(items):
     a, b = c['start'], c['end']
-    chain.append(f"movie='{p}'[c{n}]")
+    q = p.replace('\\', '/').replace(':', '\\:')          # ổ đĩa Windows
+    chain.append(f"movie='{q}'[c{n}]")
     slide = f"{y}" if a == 0 or c.get('style') == 'small' else f"{y}-40*pow(1-min((t-{a})/0.2\\,1)\\,2)"
     chain.append(f"[{last}][c{n}]overlay=x={x}:y='{slide}':eof_action=repeat:enable='gte(t,{a})*lt(t,{b})'[v{n}]")
     last = f'v{n}'

@@ -6,10 +6,10 @@
 # Cần: clang++ hoặc g++, ffmpeg (drawtext), python3 + numpy + pillow.
 set -euo pipefail
 cd "$(dirname "$0")"
+. "$(git rev-parse --show-toplevel)/.claude/skills/lam-video/scripts/may.sh"
 ROOT=$(git rev-parse --show-toplevel 2>/dev/null || (cd ../.. && pwd))
 INC="$ROOT/.claude/skills/code-to-video-cpp/library/source/96"
 [ -f "$INC/bench.hpp" ] || { echo "Không thấy renderer ở $INC. Cài skill code-to-video-cpp trước."; exit 1; }
-CXX=$(command -v clang++ || command -v g++)
 read W H FPS N < <(python3 -c "import json;d=json.load(open('timeline.json',encoding='utf-8'));print(d['width'],d['height'],d['fps'],d['frames'])")
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
 "$CXX" -O3 -ffast-math -std=c++20 -I "$INC" -I ../chung shot.cpp -o "$TMP/shot" -lpthread
